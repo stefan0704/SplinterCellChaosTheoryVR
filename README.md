@@ -1,4 +1,4 @@
-# Chaos Theory VR
+# Splinter Cell Chaos Theory VR
 
 **The *Splinter Cell: Chaos Theory* campaign in VR, played with your own hands.**
 
@@ -55,8 +55,7 @@ Single player only.
 
 ## FAQ
 
-**Does it work with Versus or co-op?** No. For Versus there is another project,
-[SCCT Versus VR](https://github.com/damian3k/scct-versus-vr) by damian3k.
+**Does it work with Versus or co-op?** No, it is for the single-player campaign only.
 
 **Which versions of the game?** Only the Steam release has been tested.
 
@@ -70,8 +69,6 @@ issues.
 ## Credits
 
 - Mod by **stefan0704**, developed with the help of AI (Claude Code).
-- [SCCT Versus VR](https://github.com/damian3k/scct-versus-vr) by damian3k, which showed that this engine could be taken
-  to OpenXR. It was studied as a reference; no code from it is used.
 - OpenXR loader and headers: Khronos Group, Apache-2.0.
 
 ## Legal
