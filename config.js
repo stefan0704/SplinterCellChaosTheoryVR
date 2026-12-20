@@ -7,7 +7,7 @@
 //          Example: lean: "clips/lean.mp4",
 //          An empty "" keeps the illustration.
 window.SITE = {
-  trailer: "",
+  trailer: "https://youtu.be/EhYKCkojESA",
   // Optional: a different video for the Spanish page. Empty uses the same one.
   trailerEs: "",
   clips: {
