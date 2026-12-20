@@ -1,6 +1,6 @@
-# SCCT Campaign VR
+# Chaos Theory VR
 
-**Play the single-player campaign of *Splinter Cell: Chaos Theory* (2005) in VR, with your own hands.**
+**The *Splinter Cell: Chaos Theory* campaign in VR, played with your own hands.**
 
 This is a native PC VR mod, not a flat screen in a headset. The world is rendered once per eye, you see through Sam's
 eyes, you have his body and arms, and the gun fires where your hand points it. No motion-controller mouse emulation.
