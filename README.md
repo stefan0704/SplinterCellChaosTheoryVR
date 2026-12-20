@@ -19,9 +19,9 @@ eyes, you have his body and arms, and the gun fires where your hand points it. N
 > **Status: in development, no download yet.** Everything in "What works" runs today on a real headset. Watch the
 > repository (Watch → Custom → Releases) to hear about the first alpha.
 
-<a href="https://youtu.be/EhYKCkojESA"><img src="img/teaser.webp" width="100%" alt="Play the teaser on YouTube. A guard seen from behind glows in thermal vision, with the player's own hand reaching for him."></a>
+https://github.com/user-attachments/assets/a3e938f9-906d-4181-832d-d602e82fe1e1
 
-<p align="center"><b><a href="https://youtu.be/EhYKCkojESA">Watch the teaser</a></b>: one minute of the first mission.</p>
+<p align="center">One minute of the first mission. <b><a href="https://youtu.be/EhYKCkojESA">Watch it in 1080p on YouTube</a></b></p>
 
 Every picture here was taken in the game, with the mod running. You can try the goggles yourself on the [website](https://stefan0704.github.io/SplinterCellChaosTheoryVR/).
 
