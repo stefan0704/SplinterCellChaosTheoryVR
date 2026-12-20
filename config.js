@@ -15,6 +15,7 @@ window.SITE = {
     throw: "",
     screen: "",
     aim: "",
+    sneak: "",
     climb: ""
   }
 };

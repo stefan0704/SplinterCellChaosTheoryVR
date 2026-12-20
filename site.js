@@ -6,28 +6,28 @@
   // ---- vision modes
   const es = root.lang === 'es', base = new URL('.', document.currentScript.src);
   const SEEN = es ? {
-    dark: 'Ves a un guardia.',
-    night: 'Visión nocturna. Había dos.',
-    thermal: 'Térmica. Pisadas calientes desde la puerta y cuatro teclas que alguien acaba de pulsar.',
-    em: 'Electromagnética. Una cámara, cables con corriente y una radio en cada guardia.'
+    dark: 'Parece que no hay nadie.',
+    night: 'Visión nocturna. Hay un guardia en la puerta de la derecha.',
+    thermal: 'Térmica. Solo destaca su calor.',
+    em: 'Electromagnética. Cables con corriente y un aparato encendido.'
   } : {
-    dark: 'You can see one guard.',
-    night: 'Night vision. There were two.',
-    thermal: 'Thermal. Warm footprints from the door, and four keys someone just pressed.',
-    em: 'Electromagnetic. A camera, live wiring, and a radio on each guard.'
+    dark: 'It looks empty.',
+    night: 'Night vision. A guard, in the doorway on the right.',
+    thermal: 'Thermal. Only his heat stands out.',
+    em: 'Electromagnetic. Live wiring, and a machine left switched on.'
   };
   const ALT = es ? {
-    start: 'Vista en primera persona de una oficina de noche. Tu mano enguantada sujeta una pistola. ',
-    dark: 'Un guardia de espaldas apunta con una linterna a una puerta.',
-    night: 'En visión nocturna verde, un segundo guardia te mira desde la oscuridad, a la izquierda.',
-    thermal: 'En visión térmica brillan dos guardias, con pisadas en el suelo y teclas calientes en un teclado.',
-    em: 'En visión electromagnética brillan en la oscuridad cables, lámparas, un teclado, una pantalla y dos radios.'
+    start: 'Vista en primera persona de una sala de piedra a oscuras. ',
+    dark: 'Una lámpara ilumina un hueco con una mesa y una silla. La puerta de al lado está en negro.',
+    night: 'En visión nocturna verde se ve a un guardia de pie en la puerta de la derecha.',
+    thermal: 'En visión térmica, el calor del guardia destaca en la puerta.',
+    em: 'En visión electromagnética brillan el cable de la lámpara y un aparato encendido.'
   } : {
-    start: 'First-person view of a dark office at night. Your gloved hand holds a pistol. ',
-    dark: 'A guard with his back to you points a torch at a door.',
-    night: 'In green night vision, a second guard faces you from the dark on the left.',
-    thermal: 'In thermal vision, two guards glow, with footprints on the floor and warm keys on a keypad.',
-    em: 'In electromagnetic vision, wiring, lamps, a keypad, a screen and two radios glow in the dark.'
+    start: 'First-person view of a dark stone room. ',
+    dark: 'A lamp lights an alcove with a desk and a chair. The doorway beside it is black.',
+    night: 'In green night vision, a guard stands in the doorway on the right.',
+    thermal: 'In thermal vision, the guard’s heat stands out in the doorway.',
+    em: 'In electromagnetic vision, the lamp cable and a machine glow.'
   };
   const SAY = es ? { trailer: 'Tráiler de Splinter Cell Chaos Theory VR', play: 'Reproducir', pause: 'Pausar' } : { trailer: 'Splinter Cell Chaos Theory VR trailer', play: 'Play', pause: 'Pause' };
   const scene = $('.hero .scene'), source = $('.hero source'), pull = $('.pull'), lens = $('.lens'), radios = $$('[name=vision]');
