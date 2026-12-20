@@ -93,10 +93,11 @@ html:not([data-vision=dark]) .pull{--drop:-200%;visibility:hidden;transition:tra
 .gear{padding-top:clamp(40px,6vw,90px)}
 .map{--w:min(44vw,700px);position:relative;width:min(100%,1500px);margin:auto;padding-inline:var(--side)}
 .fig{width:var(--w);margin:auto}
-.fig img{width:100%;-webkit-mask:linear-gradient(#000 78%,transparent),radial-gradient(ellipse 62% 78% at 50% 34%,#000 70%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(#000 78%,transparent),radial-gradient(ellipse 62% 78% at 50% 34%,#000 70%,transparent);mask-composite:intersect}
+.fig img{width:100%;-webkit-mask:linear-gradient(transparent,#000 12%,#000 78%,transparent),radial-gradient(ellipse 54% 76% at 50% 36%,#000 52%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(transparent,#000 12%,#000 78%,transparent),radial-gradient(ellipse 54% 76% at 50% 36%,#000 52%,transparent);mask-composite:intersect}
 .map ul{list-style:none}
 .map li{position:absolute;top:var(--y);width:calc((100% - var(--w))/2 - var(--side));padding-top:12px}
-.map li p{color:var(--dim);max-width:31ch}
+.map li p{color:var(--dim);max-width:33ch;font-size:15.5px;line-height:1.45}
+.map li p+h3{margin-top:10px}
 .map li::before{content:"";position:absolute;top:0;height:1.5px;background:linear-gradient(90deg,var(--line),var(--hot))}
 .map li::after{content:"";position:absolute;top:-5px;width:12px;height:12px;border-radius:50%;background:var(--hot);box-shadow:0 0 0 4px color-mix(in srgb,var(--bg) 70%,transparent)}
 .map .l{left:var(--side)}
@@ -146,7 +147,7 @@ details p{padding-bottom:18px;color:var(--dim)}
 footer{border-top:1px solid var(--line);padding:32px var(--side) 48px;color:var(--dim);font-size:14px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px clamp(28px,6vw,96px)}
 
 @media(max-width:1200px){nav{display:none}.vision{margin-left:auto}}
-@media(max-width:1240px){
+@media(max-width:1300px){
   .map{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
   .fig{width:100%}
   .map li{position:static;width:auto;padding:13px 0;border-top:1px solid var(--line)}

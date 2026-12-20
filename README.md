@@ -58,8 +58,9 @@ Every picture here was taken in the game, with the mod running. You can try the 
 - Analog movement: how far you push the stick is how much noise you make
 
 **Use your gear**
-- Pull your goggles down with your hand to switch vision modes
-- A screen on your forearm for the OPSAT, the map, sticky cameras, the optic cable and laptops. Press it with your finger
+- Pull your goggles down with your hand to switch vision modes, or reach for them with your right hand for the EEV scanner
+- A device on your right forearm with your health, light and noise
+- A screen on your left forearm for the OPSAT, the map, sticky cameras, the optic cable and laptops. Press it with your finger
 - Menus on a large screen with a laser pointer
 
 ## In progress
@@ -95,7 +96,7 @@ Single player only.
 
 **Which versions of the game?** Only the Steam release has been tested.
 
-**When can I play it?** No date yet. The [teaser](https://youtu.be/EhYKCkojESA) is out, and the download will come later, on a mod site.
+**When can I play it?** No date yet. The [teaser](https://youtu.be/EhYKCkojESA) is out, and the download will come later.
 
 **Will it cost anything?** No. It is and will stay free.
 
@@ -110,5 +111,5 @@ issues.
 ## Legal
 
 Unofficial, free fan project, not affiliated with or endorsed by Ubisoft. *Tom Clancy's Splinter Cell* and
-*Chaos Theory* are trademarks of Ubisoft Entertainment. The logo is the original game's, with "VR" added for this mod. No game code or assets are distributed here.
+*Chaos Theory* are trademarks of Ubisoft Entertainment. The logo is the original game's, with "VR" added for this mod. No game files are distributed here.
 The pictures were taken while playing with the mod.
