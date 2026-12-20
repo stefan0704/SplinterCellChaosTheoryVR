@@ -29,7 +29,7 @@
     thermal: 'In thermal vision, the guard’s heat stands out in the doorway.',
     em: 'In electromagnetic vision, the lamp cable and a machine glow.'
   };
-  const SAY = es ? { trailer: 'Tráiler de Splinter Cell Chaos Theory VR', play: 'Reproducir', pause: 'Pausar' } : { trailer: 'Splinter Cell Chaos Theory VR trailer', play: 'Play', pause: 'Pause' };
+  const SAY = es ? { trailer: 'Teaser de Splinter Cell Chaos Theory VR', play: 'Reproducir', pause: 'Pausar' } : { trailer: 'Splinter Cell Chaos Theory VR teaser', play: 'Play', pause: 'Pause' };
   const scene = $('.hero .scene'), source = $('.hero source'), pull = $('.pull'), lens = $('.lens'), radios = $$('[name=vision]');
   const hero = (m, p) => `${base}img/hero-${p ? 'p-' : ''}${m}.webp`;
   const tall = () => matchMedia(source.media).matches;
@@ -104,7 +104,9 @@
   const id = (((es && site.trailerEs) || site.trailer || '').trim().match(/(?:v=|youtu\.be\/|shorts\/|embed\/|live\/|^)([\w-]{11})(?![\w-])/) || [])[1];
   if (id) {
     root.classList.add('on');
-    $('.play').addEventListener('click', () => {
+    $('.play').addEventListener('click', e => {
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
       const f = document.createElement('iframe');
       f.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
       f.title = SAY.trailer;

@@ -19,6 +19,10 @@ eyes, you have his body and arms, and the gun fires where your hand points it. N
 > **Status: in development, no download yet.** Everything in "What works" runs today on a real headset. Watch the
 > repository (Watch → Custom → Releases) to hear about the first alpha.
 
+<a href="https://youtu.be/EhYKCkojESA"><img src="img/teaser.webp" width="100%" alt="Play the teaser on YouTube. A guard seen from behind glows in thermal vision, with the player's own hand reaching for him."></a>
+
+<p align="center"><b><a href="https://youtu.be/EhYKCkojESA">Watch the teaser</a></b>: one minute of the first mission.</p>
+
 Every picture here was taken in the game, with the mod running. You can try the goggles yourself on the [website](https://stefan0704.github.io/SplinterCellChaosTheoryVR/).
 
 <table>
@@ -91,7 +95,7 @@ Single player only.
 
 **Which versions of the game?** Only the Steam release has been tested.
 
-**When can I play it?** No date yet. The trailer comes first, then a download on a mod site.
+**When can I play it?** No date yet. The [teaser](https://youtu.be/EhYKCkojESA) is out, and the download will come later, on a mod site.
 
 **Will it cost anything?** No. It is and will stay free.
 

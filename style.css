@@ -20,7 +20,6 @@ abbr{text-decoration:none}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .skip{position:fixed;left:8px;top:-60px;z-index:30;background:var(--hot);color:var(--on);padding:12px 18px}
 .skip:focus{top:8px}
-html:not(.on) .has-trailer,.on .no-trailer{display:none!important}
 
 /* header */
 .bar{position:fixed;inset:0 0 auto;z-index:10;display:flex;align-items:center;gap:24px;height:60px;padding-inline:var(--side);background:linear-gradient(var(--bg) 62%,transparent)}
