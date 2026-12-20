@@ -2,6 +2,8 @@
 
 **The *Splinter Cell: Chaos Theory* campaign in VR, played with your own hands.**
 
+**Website: https://stefan0704.github.io/SplinterCellChaosTheoryVR/**
+
 This is a native PC VR mod, not a flat screen in a headset. The world is rendered once per eye, you see through Sam's
 eyes, you have his body and arms, and the gun fires where your hand points it. No motion-controller mouse emulation.
 
