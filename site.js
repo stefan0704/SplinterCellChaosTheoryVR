@@ -4,20 +4,34 @@
   const site = window.SITE || { clips: {} };
 
   // ---- vision modes
-  const SEEN = {
+  const es = root.lang === 'es', base = new URL('.', document.currentScript.src);
+  const SEEN = es ? {
+    dark: 'Ves a un guardia.',
+    night: 'Visión nocturna. Había dos.',
+    thermal: 'Térmica. Pisadas calientes desde la puerta y cuatro teclas que alguien acaba de pulsar.',
+    em: 'Electromagnética. Una cámara, cables con corriente y una radio en cada guardia.'
+  } : {
     dark: 'You can see one guard.',
     night: 'Night vision. There were two.',
     thermal: 'Thermal. Warm footprints from the door, and four keys someone just pressed.',
     em: 'Electromagnetic. A camera, live wiring, and a radio on each guard.'
   };
-  const ALT = {
+  const ALT = es ? {
+    start: 'Vista en primera persona de una oficina de noche. Tu mano enguantada sujeta una pistola. ',
+    dark: 'Un guardia de espaldas apunta con una linterna a una puerta.',
+    night: 'En visión nocturna verde, un segundo guardia te mira desde la oscuridad, a la izquierda.',
+    thermal: 'En visión térmica brillan dos guardias, con pisadas en el suelo y teclas calientes en un teclado.',
+    em: 'En visión electromagnética brillan en la oscuridad cables, lámparas, un teclado, una pantalla y dos radios.'
+  } : {
+    start: 'First-person view of a dark office at night. Your gloved hand holds a pistol. ',
     dark: 'A guard with his back to you points a torch at a door.',
     night: 'In green night vision, a second guard faces you from the dark on the left.',
     thermal: 'In thermal vision, two guards glow, with footprints on the floor and warm keys on a keypad.',
     em: 'In electromagnetic vision, wiring, lamps, a keypad, a screen and two radios glow in the dark.'
   };
+  const SAY = es ? { trailer: 'Tráiler de Splinter Cell Chaos Theory VR', play: 'Reproducir', pause: 'Pausar' } : { trailer: 'Splinter Cell Chaos Theory VR trailer', play: 'Play', pause: 'Pause' };
   const scene = $('.hero .scene'), source = $('.hero source'), pull = $('.pull'), lens = $('.lens'), radios = $$('[name=vision]');
-  const hero = (m, p) => `img/hero-${p ? 'p-' : ''}${m}.webp`;
+  const hero = (m, p) => `${base}img/hero-${p ? 'p-' : ''}${m}.webp`;
   const tall = () => matchMedia(source.media).matches;
   const load = src => { const i = new Image(); i.src = src; return i.decode().catch(() => {}); };
   const wait = ms => new Promise(r => setTimeout(r, ms));
@@ -29,9 +43,9 @@
     root.dataset.vision = m;
     source.srcset = hero(m, true);
     scene.src = hero(m);
-    scene.alt = 'First-person view of a dark office at night. Your gloved hand holds a pistol. ' + ALT[m];
-    art.forEach(i => { i.src = `img/${i.dataset.art}-${m}.webp`; });
-    $$('[data-clip] video').forEach(v => { v.poster = `img/${v.dataset.poster}-${m}.webp`; });
+    scene.alt = ALT.start + ALT[m];
+    art.forEach(i => { i.src = `${base}img/${i.dataset.art}-${m}.webp`; });
+    $$('[data-clip] video').forEach(v => { v.poster = `${base}img/${v.dataset.poster}-${m}.webp`; });
     $('#seen').textContent = SEEN[m];
     $('meta[name=theme-color]').content = getComputedStyle(root).getPropertyValue('--bg').trim();
     radios.forEach(r => { r.checked = r.value === m; });
@@ -42,12 +56,12 @@
     target = m;
     const me = ++turn, ready = load(hero(m, tall()));
     if (still.matches) { await ready; if (me === turn) apply(m); return; }
-    const img = $('img', lens), down = mode === 'dark' && m !== 'dark';
+    const img = $('.gogs', lens), down = mode === 'dark' && m !== 'dark';
     lens.getAnimations({ subtree: true }).forEach(a => a.cancel());
     lens.style.visibility = 'visible';
     if (down) {
       // the goggles come down over your eyes
-      const box = $('img', pull).getBoundingClientRect(), y = Math.max(box.top, -box.height), k = innerWidth / box.width * 2.6;
+      const box = $('.gogs', pull).getBoundingClientRect(), y = Math.max(box.top, -box.height), k = innerWidth / box.width * 2.6;
       if (document.activeElement === pull) radios.find(r => r.value === m).focus({ preventScroll: true });
       pull.style.visibility = 'hidden';
       img.style.visibility = 'visible';
@@ -87,13 +101,13 @@
   pull.addEventListener('click', () => { if (moved <= 60) look('night'); moved = 0; });
 
   // ---- trailer (config.js)
-  const id = ((site.trailer || '').trim().match(/(?:v=|youtu\.be\/|shorts\/|embed\/|live\/|^)([\w-]{11})(?![\w-])/) || [])[1];
+  const id = (((es && site.trailerEs) || site.trailer || '').trim().match(/(?:v=|youtu\.be\/|shorts\/|embed\/|live\/|^)([\w-]{11})(?![\w-])/) || [])[1];
   if (id) {
     root.classList.add('on');
     $('.play').addEventListener('click', () => {
       const f = document.createElement('iframe');
       f.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
-      f.title = 'Splinter Cell Chaos Theory VR trailer';
+      f.title = SAY.trailer;
       f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
       f.allowFullscreen = true;
       f.referrerPolicy = 'strict-origin-when-cross-origin';
@@ -108,12 +122,12 @@
     const src = (site.clips || {})[box.dataset.clip];
     if (!src) return;
     const img = $('img', box), v = document.createElement('video'), b = document.createElement('button');
-    Object.assign(v, { src, muted: true, loop: true, playsInline: true, preload: 'none', poster: img.src });
+    Object.assign(v, { src: new URL(src, base).href, muted: true, loop: true, playsInline: true, preload: 'none', poster: img.src });
     v.dataset.poster = img.dataset.art;
     v.setAttribute('aria-label', img.alt);
     b.type = 'button'; b.className = 'hold';
     const name = box.parentElement.querySelector('h2,h3').textContent;
-    const paint = () => { b.innerHTML = v.paused ? PLAY : PAUSE; b.setAttribute('aria-label', `${v.paused ? 'Play' : 'Pause'} clip: ${name}`); };
+    const paint = () => { b.innerHTML = v.paused ? PLAY : PAUSE; b.setAttribute('aria-label', `${v.paused ? SAY.play : SAY.pause} clip: ${name}`); };
     let held = still.matches;
     b.addEventListener('click', () => { held = !v.paused; held ? v.pause() : v.play().catch(() => {}); });
     v.addEventListener('play', paint); v.addEventListener('pause', paint); paint();

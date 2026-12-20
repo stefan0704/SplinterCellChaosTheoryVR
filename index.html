@@ -4,12 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Splinter Cell Chaos Theory VR: free PC VR mod</title>
-<meta name="description" content="A free mod that brings the Splinter Cell: Chaos Theory campaign to PC VR, played with your own hands. In development.">
+<meta name="description" content="A free mod that brings the Splinter Cell: Chaos Theory campaign to PC VR, played with your own hands.">
 <link rel="canonical" href="https://stefan0704.github.io/SplinterCellChaosTheoryVR/">
+<link rel="alternate" hreflang="en" href="https://stefan0704.github.io/SplinterCellChaosTheoryVR/">
+<link rel="alternate" hreflang="es" href="https://stefan0704.github.io/SplinterCellChaosTheoryVR/es/">
 <meta name="theme-color" content="#05070a">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Splinter Cell Chaos Theory VR">
-<meta property="og:description" content="The campaign in PC VR, played with your own hands. Free mod, in development.">
+<meta property="og:description" content="The campaign in PC VR, played with your own hands. Free mod.">
 <meta property="og:url" content="https://stefan0704.github.io/SplinterCellChaosTheoryVR/">
 <meta property="og:image" content="https://stefan0704.github.io/SplinterCellChaosTheoryVR/img/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -33,7 +35,7 @@
     <span>Chaos Theory VR</span>
   </a>
   <nav aria-label="Sections">
-    <a href="#trailer">Trailer</a><a href="#gear">Gear</a><a href="#hands">Hands</a><a href="#next">In progress</a><a href="#need">Requirements</a><a href="#faq">FAQ</a>
+    <a href="#trailer">Trailer</a><a href="#hands">Hands</a><a href="#gear">Gear</a><a href="#next">What’s next</a><a href="#need">Requirements</a><a href="#faq">FAQ</a>
   </nav>
   <fieldset class="vision">
     <legend class="vh">Vision mode of this page</legend>
@@ -42,6 +44,7 @@
     <label><input type="radio" name="vision" value="thermal"><span>Thermal</span></label>
     <label><input type="radio" name="vision" value="em"><span><abbr title="Electromagnetic">EM</abbr></span></label>
   </fieldset>
+  <a class="lang" href="es/" lang="es" hreflang="es" aria-label="Español">ES</a>
 </header>
 
 <main id="main">
@@ -51,18 +54,18 @@
     <img class="scene" src="img/hero-dark.webp" width="1920" height="1080" fetchpriority="high" alt="First-person view of a dark office at night. Your gloved hand holds a pistol. A guard with his back to you points a torch at a door.">
   </picture>
   <button class="pull" type="button" aria-describedby="seen">
-    <img src="img/visor.webp" width="1200" height="456" alt="" draggable="false">
-    <span>Pull down your goggles</span>
+    <span class="gogs"><img src="img/visor.webp" width="1200" height="456" alt="" draggable="false"><img class="hand" src="img/hand.webp" width="1060" height="420" alt="" draggable="false"></span>
+    <span class="say">Pull down your goggles</span>
   </button>
   <div class="title">
     <h1><span>Splinter Cell</span> <span class="big">Chaos Theory</span> <span class="vr">VR</span></h1>
     <div class="pitch">
       <p class="lead">The campaign in VR, played with your own hands.</p>
-      <p class="status">Free mod for PC VR. In development, no download yet.</p>
+      <p class="status">Free mod for PC VR.</p>
     </div>
     <p class="go">
       <a class="btn" href="https://github.com/stefan0704/SplinterCellChaosTheoryVR">Follow on GitHub</a>
-      <a class="btn line no-trailer" href="#gear">See what works</a>
+      <a class="btn line no-trailer" href="#hands">See what you can do</a>
       <a class="btn line has-trailer" href="#trailer">Watch the trailer</a>
     </p>
   </div>
@@ -71,7 +74,7 @@
 
 <section class="trailer" id="trailer" aria-labelledby="h-trailer">
   <div class="screen">
-    <img data-art="gog" src="img/gog-dark.webp" width="1680" height="720" loading="lazy" alt="A pair of two-lens night vision goggles on a wet concrete floor, lenses glowing.">
+    <img data-art="two" src="img/two-dark.webp" width="1680" height="720" loading="lazy" alt="First-person view: you hold up both gloved hands in a dark room, with moonlight falling from a skylight.">
     <button class="play has-trailer" type="button"><svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15l13-7.5z"/></svg><span class="vh">Play the trailer</span></button>
   </div>
   <div class="under no-trailer">
@@ -84,26 +87,6 @@
   <div class="under has-trailer">
     <h2>Watch it run</h2>
     <div><p>The campaign as you see it in the headset. Pressing play loads YouTube. The first download comes next, on a mod site, with no date yet.</p></div>
-  </div>
-</section>
-
-<section class="gear" id="gear" aria-labelledby="h-gear">
-  <div class="head">
-    <h2 id="h-gear">Your gear is where you left it</h2>
-    <p>No weapon wheel. Reach for the spot on your body, grip, and it is in your hand. All of this works today.</p>
-  </div>
-  <div class="map">
-    <div class="fig">
-      <img data-art="body" src="img/body-dark.webp" width="1080" height="1350" loading="lazy" alt="Front view of an agent in a dark suit: goggles on the forehead, rifle behind the right shoulder, knife and grenade on the chest, a screen on the left forearm and a pistol on the right hip.">
-    </div>
-    <ul>
-      <li class="l" style="--y:13.5%;--x:0.29"><h3>Right shoulder</h3><p>The SC-20K. Hold it with both hands, and swap its attachment and launcher ammo with your left.</p></li>
-      <li class="r" style="--y:11%;--x:0.5"><h3>Forehead</h3><p>Your goggles. Pull them down with your hand to switch between night, thermal and electromagnetic.</p></li>
-      <li class="l" style="--y:37%;--x:0.445"><h3>Chest, the blade</h3><p>A knife you draw yourself. With empty hands, throw a real punch.</p></li>
-      <li class="r" style="--y:37%;--x:0.56"><h3>Chest, the rest</h3><p>Frag, flash and smoke. Take one and throw it.</p></li>
-      <li class="l" style="--y:69%;--x:0.33"><h3>Right hip</h3><p>The pistol, with iron sights that line up with where the bullet goes.</p></li>
-      <li class="r" style="--y:52%;--x:0.68"><h3>Left forearm</h3><p>A screen for the OPSAT, the map, sticky cameras, the optic cable and laptops. Press it with your finger.</p></li>
-    </ul>
   </div>
 </section>
 
@@ -129,13 +112,33 @@
   </div>
 </section>
 
+<section class="gear" id="gear" aria-labelledby="h-gear">
+  <div class="head">
+    <h2 id="h-gear">Your gear is where you left it</h2>
+    <p>No weapon wheel. Reach for the spot on your body, grip, and it is in your hand. All of this works today.</p>
+  </div>
+  <div class="map">
+    <div class="fig">
+      <img data-art="sil" src="img/sil-dark.webp" width="1080" height="1350" loading="lazy" alt="Silhouette of a person seen from the front, with the gear in place: goggles on the forehead, rifle behind the right shoulder, knife and grenade on the chest, a screen on the left forearm and a pistol on the right hip.">
+    </div>
+    <ul>
+      <li class="l" style="--y:13.5%;--x:0.29"><h3>Right shoulder</h3><p>The SC-20K. Hold it with both hands, and swap its attachment and launcher ammo with your left.</p></li>
+      <li class="r" style="--y:11%;--x:0.5"><h3>Forehead</h3><p>Your goggles. Pull them down with your hand to switch between night, thermal and electromagnetic.</p></li>
+      <li class="l" style="--y:37%;--x:0.445"><h3>Chest, the blade</h3><p>A knife you draw yourself. With empty hands, throw a real punch.</p></li>
+      <li class="r" style="--y:37%;--x:0.56"><h3>Chest, the rest</h3><p>Frag, flash and smoke. Take one and throw it.</p></li>
+      <li class="l" style="--y:69%;--x:0.33"><h3>Right hip</h3><p>The pistol, with iron sights that line up with where the bullet goes.</p></li>
+      <li class="r" style="--y:52%;--x:0.68"><h3>Left forearm</h3><p>A screen for the OPSAT, the map, sticky cameras, the optic cable and laptops. Press it with your finger.</p></li>
+    </ul>
+  </div>
+</section>
+
 <section class="next" id="next" aria-labelledby="h-next">
   <div class="shot" data-clip="climb"><img data-art="climb" src="img/climb-dark.webp" width="1600" height="900" loading="lazy" alt="Looking up a ladder in a narrow shaft, both gloved hands gripping the rungs."></div>
   <div class="text">
-    <h2 id="h-next">In progress: climbing by hand</h2>
-    <p>None of this is part of what works today.</p>
+    <h2 id="h-next">In development</h2>
+    <p>What I plan to add next. None of it is finished yet.</p>
     <ul>
-      <li>Ladders and ledges</li>
+      <li>Climbing ladders and ledges by hand</li>
       <li>Pipes, rappel and zip lines</li>
       <li>Opening doors and grabbing guards by hand</li>
       <li>A physical scope for the rifle</li>
@@ -181,7 +184,7 @@
   <p>Mod by stefan0704, developed with the help of AI (Claude Code). OpenXR loader and headers by the Khronos Group, Apache-2.0. The pictures on this page were made for it and are not from the game.</p>
 </footer>
 
-<div class="lens" aria-hidden="true"><img src="img/visor.webp" width="1200" height="456" alt=""></div>
+<div class="lens" aria-hidden="true"><span class="gogs"><img src="img/visor.webp" width="1200" height="456" alt=""><img class="hand" src="img/hand.webp" width="1060" height="420" alt=""></span></div>
 <script src="config.js"></script>
 <script src="site.js"></script>
 </body>

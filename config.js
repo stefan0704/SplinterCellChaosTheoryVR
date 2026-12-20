@@ -8,6 +8,8 @@
 //          An empty "" keeps the illustration.
 window.SITE = {
   trailer: "",
+  // Optional: a different video for the Spanish page. Empty uses the same one.
+  trailerEs: "",
   clips: {
     lean: "",
     throw: "",
