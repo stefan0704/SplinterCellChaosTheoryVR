@@ -2,7 +2,7 @@
 
 **The *Splinter Cell: Chaos Theory* campaign in VR, played with your own hands.**
 
-<a href="https://stefan0704.github.io/SplinterCellChaosTheoryVR/"><img src="img/visions.webp" width="100%" alt="A dark stone room with one lamp. It looks empty. Night vision comes down over it and a guard is standing in a doorway. Then thermal vision, where his heat stands out, and electromagnetic vision."></a>
+<a href="https://stefan0704.github.io/SplinterCellChaosTheoryVR/"><img src="img/visions.webp" width="100%" alt="Splinter Cell Chaos Theory VR. A dark stone room with one lamp. It looks empty. Night vision comes down over it and a guard is standing in a doorway. Then thermal vision, where his heat stands out, and electromagnetic vision."></a>
 
 <p align="center">
   <a href="https://stefan0704.github.io/SplinterCellChaosTheoryVR/"><b>Website</b></a> ·
@@ -106,5 +106,5 @@ issues.
 ## Legal
 
 Unofficial, free fan project, not affiliated with or endorsed by Ubisoft. *Tom Clancy's Splinter Cell* and
-*Chaos Theory* are trademarks of Ubisoft Entertainment. No game code or assets are distributed here.
+*Chaos Theory* are trademarks of Ubisoft Entertainment. The logo is the original game's, with "VR" added for this mod. No game code or assets are distributed here.
 The pictures were taken while playing with the mod.
