@@ -2,13 +2,39 @@
 
 **The *Splinter Cell: Chaos Theory* campaign in VR, played with your own hands.**
 
-**Website: https://stefan0704.github.io/SplinterCellChaosTheoryVR/**
+<a href="https://stefan0704.github.io/SplinterCellChaosTheoryVR/"><img src="img/visions.webp" width="100%" alt="A dark stone room with one lamp. It looks empty. Night vision comes down over it and a guard is standing in a doorway. Then thermal vision, where his heat stands out, and electromagnetic vision."></a>
+
+<p align="center">
+  <a href="https://stefan0704.github.io/SplinterCellChaosTheoryVR/"><b>Website</b></a> ·
+  <a href="https://stefan0704.github.io/SplinterCellChaosTheoryVR/es/"><b>Web en español</b></a> ·
+  <a href="#what-works">What works</a> ·
+  <a href="#in-progress">In progress</a> ·
+  <a href="#requirements">Requirements</a> ·
+  <a href="#faq">FAQ</a>
+</p>
 
 This is a native PC VR mod, not a flat screen in a headset. The world is rendered once per eye, you see through Sam's
 eyes, you have his body and arms, and the gun fires where your hand points it. No motion-controller mouse emulation.
 
 > **Status: in development, no download yet.** Everything in "What works" runs today on a real headset. Watch the
 > repository (Watch → Custom → Releases) to hear about the first alpha.
+
+Every picture here was taken in the game, with the mod running. You can try the goggles yourself on the [website](https://stefan0704.github.io/SplinterCellChaosTheoryVR/).
+
+<table>
+  <tr>
+    <td width="50%"><img src="img/lean-dark.webp" alt="Your hand on a wall as you lean out. Past the corner, a guard stands in a room lit by fire."><br><b>Lean past the corner.</b> Step or lean in your room and Sam moves with you.</td>
+    <td width="50%"><img src="img/screen-dark.webp" alt="The screen strapped to your left forearm shows a camera view of a pair of boots."><br><b>Press the screen on your arm.</b> Map, cameras and OPSAT.</td>
+  </tr>
+  <tr>
+    <td><img src="img/throw-dark.webp" alt="Your raised hand holds a glass bottle, ready to throw it down a dark passage."><br><b>Throw a bottle the other way.</b> Bottles and cans distract guards.</td>
+    <td><img src="img/lean-thermal.webp" alt="The same corner in thermal vision: your hand and the guard glow."><br><b>The same corner in thermal.</b> Pull the goggles down with your hand.</td>
+  </tr>
+</table>
+
+<img src="img/sneak-thermal.webp" width="100%" alt="Thermal vision inside a tent: a guard with his back to you glows red, and your open hand is right behind him.">
+
+<p align="center"><b>Get this close.</b> How far you push the stick is how much noise you make.</p>
 
 ## What works
 
@@ -33,6 +59,10 @@ eyes, you have his body and arms, and the gun fires where your hand points it. N
 - Menus on a large screen with a laser pointer
 
 ## In progress
+
+None of this is finished yet.
+
+<img src="img/climb-night.webp" width="60%" alt="Night vision: both gloved hands grip a ledge at the top of the lighthouse, under a stormy sky.">
 
 - Climbing with your hands: ladders and ledges
 - Pipes, rappel and zip lines by hand
@@ -77,3 +107,4 @@ issues.
 
 Unofficial, free fan project, not affiliated with or endorsed by Ubisoft. *Tom Clancy's Splinter Cell* and
 *Chaos Theory* are trademarks of Ubisoft Entertainment. No game code or assets are distributed here.
+The pictures were taken while playing with the mod.
