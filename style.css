@@ -129,6 +129,8 @@ figcaption p,.also p,.next .text>p{color:var(--dim)}
 .next .text>p{margin-top:18px}
 .next ul{margin-top:18px;padding-left:0;list-style:none}
 .next li{padding:11px 0;border-top:1px solid var(--line);font-weight:550}
+.next h3{margin-top:30px}
+.next .plan li{padding:7px 0;font-weight:400;font-size:15.5px;line-height:1.4;color:var(--dim)}
 
 /* requirements, faq, follow */
 .need,.faq,.follow{padding-block:clamp(56px,8vw,120px) 0}
