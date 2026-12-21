@@ -19,7 +19,7 @@ eyes, you have his body and arms, and the gun fires where your hand points it. N
 > **Status: in development, no download yet.** Everything in "What works" runs today on a real headset. Watch the
 > repository (Watch → Custom → Releases) to hear about the first alpha.
 
-https://github.com/user-attachments/assets/a3e938f9-906d-4181-832d-d602e82fe1e1
+https://github.com/user-attachments/assets/1c2b31bc-68cb-42af-9940-fd2194017c24
 
 <p align="center">One minute of the first mission. <b><a href="https://youtu.be/EhYKCkojESA">Watch it in 1080p on YouTube</a></b></p>
 
